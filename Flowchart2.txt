@@ -1,0 +1,7 @@
+Flowchart TD
+A ([Start]) --› B [/Input grade/]
+B -→> C (Is grade >=607}
+C -- YES --> D [/Display Passed/]
+C -- NO --> D [/Display Failed/]
+D -› F ([End])
+E --> F

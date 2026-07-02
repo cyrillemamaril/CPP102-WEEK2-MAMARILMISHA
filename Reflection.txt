@@ -1,0 +1,1 @@
+I recently learned how to design algorithms, write pseudocode, and create flowcharts to plan out a program before actually coding it. I also picked up the basic Git commands that help me save and manage my files. Going through this activity really sharpened my problem solving skills and gave me more confidence in programming

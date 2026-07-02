@@ -1,0 +1,6 @@
+Flowchart TD
+A ([Start]) --› B [/Input num1/]
+B --› C [/Input num2/]
+C -→› D [ Sum = numi + num2 ]
+C --› E [/Display sum/]
+D --› F ([End])

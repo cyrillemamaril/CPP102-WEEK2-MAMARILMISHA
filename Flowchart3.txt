@@ -1,0 +1,7 @@
+flowchart TD
+A ([Start]) --› B [/Input number/]
+B -→> C {Is number >=0?}
+C -- YES -→> D [/Display Positive/]
+C -- NO →→> D [/Display Negative/]
+D -→> F ([End])
+E -→> F
